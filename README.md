@@ -42,18 +42,31 @@ Dane programu to ciąg wierszy. W każdym wierszu jest jedno polecenie.
 
 Polecenie jest słowem języka opisanego gramatyką, z symbolem początkowym <polecenie>, w rozszerzonej notacji BNF:
 
+
 polecenie ::= odśmiecanie | przypisanie
+
 odśmiecanie ::= "#"
+
 przypisanie ::= lewa "=" prawa
+
 lewa ::= zmienna
+
 prawa ::= zmienna | brak | nowy
+
 zmienna ::= statyczna | dynamiczna
+
 statyczna ::= "a" | ... | "z"
+
 dynamiczna::= zmienna atrybut
+
 atrybut ::= "0" | "1"
+
 brak ::= "$"
+
 nowy ::= "@"
+
 We fragmencie wykropkowanym są produkcje z literami od b do y.
+
 
 Oprócz znaków odpowiadających symbolom końcowym gramatyki, w wierszu polecenia nie może być żadnych innych znaków, nawet spacji.
 
